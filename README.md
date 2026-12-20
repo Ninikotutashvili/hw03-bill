@@ -1,2 +1,9 @@
 # hw03-bill
-JavaScript homework: bill splitting, remainder calculation, and basic operators.
+სრული ანგარიში: 87
+მეგობრების რაოდენობა: 4
+თითოეულის გადასახდელი: 21
+დარჩენილი თანხა: 3
+მეგობრების რაოდენობა ლუწია: true
+საფულეში საკმარისი თანხაა: true
+ანგარიში 87-ის ტოლია: true
+Number("ten"): NaN
